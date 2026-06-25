@@ -1,8 +1,10 @@
-# ScreenSearchClick
-An application that looks for something configured on the screen and clicks on it with a customizable time interval.
+# Vision Auto-Clicker
 
-Use the images folder to place the images that will be searched for on the screen.
+An automated tool utilizing OpenCV and PyAutoGUI to perform screen-based template matching and simulate mouse interactions. It is designed to automate repetitive GUI tasks across any application by detecting specific on-screen elements.
 
-The app takes screenshots and searches for each image using visual recognition.
-If it finds an image, it moves the mouse to the center of that image and clicks.
-If it doesn't find one, it waits the interval and repeats.
+## Requirements
+
+* Python 3.x
+* `opencv-python`
+* `pyautogui`
+* `numpy`
